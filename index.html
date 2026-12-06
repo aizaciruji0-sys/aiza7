@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#09090b">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https:; img-src 'self' blob: https:; style-src 'self'; script-src 'self'; manifest-src 'self' blob:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'">
+  <title>AIZA</title>
+  <link rel="icon" id="app-ico" type="image/png">
+  <link rel="manifest" id="pwa-man">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./data.js" defer></script>
+  <script src="./print.js" defer></script>
+  <script src="./cam.js" defer></script>
+  <script src="./sync.js" defer></script>
+  <script src="./calc.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header id="h"><button data-a="menu">≡</button><input type="search" id="q" placeholder="cari..."><button data-a="refresh">↻</button><button data-a="scan">⌖</button><button data-a="add">+</button><button data-a="pub-login" hidden>→</button></header>
+  <p id="msg" data-a="closemsg" hidden></p>
+  <div id="scan-box" hidden><video id="scan-vid" autoplay playsinline muted></video><button data-a="stop-scan">✕</button></div>
+  <main>
+    <div id="tools" hidden><select id="sh-sel" data-a="sh-sel"></select><select id="st-sel" data-a="st-sel"></select><button data-a="dir">^</button><button data-a="grid">#</button><select id="act-sel" data-a="act-sel"><option value="" disabled selected>aksi</option><option value="edit">ubah</option><option value="tsv">ekspor</option><option value="imp">impor</option><option value="clear">hapus</option></select></div>
+    <div id="box-form"></div><div id="box-dash"></div><div id="box-nota"><pre id="tape"></pre></div><div id="list"></div>
+  </main>
+  <footer id="ft"></footer>
+  <input id="f-cam" type="file" accept="image/*" capture="environment" hidden><input id="f-img" type="file" accept="image/*" hidden><input id="f-doc" type="file" hidden><input id="f-imp" type="file" accept=".tsv,.txt,.csv,.json" hidden><input id="f-json" type="file" accept=".json,application/json" hidden>
+</body>
+</html>
